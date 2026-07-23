@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', 'IBM Plex Mono', monospace;
+  @apply bg-black text-gray-100;
+}
