@@ -1,7 +1,7 @@
 export const siteConfig = {
-  name: "Abdulaziz Abbas",
+  name: "Abdelaziz Abbas",
   title: "Senior Full Stack Developer",
-  description: "Portfolio website of Abdulaziz Abbas",
+  description: "Portfolio website of Abdelaziz Abbas",
   accentColor: "#10b981",
   social: {
     email: "abdelazizahmed1717@gmail.com",
